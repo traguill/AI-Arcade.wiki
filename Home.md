@@ -1,6 +1,6 @@
 Welcome to the AI-Arcade wiki!
 
-1. **[Type of agents](https://github.com/traguill/AI-Arcade/wiki/Type-of-agent)**
+1. **[Type of agents](https://github.com/traguill/AI-Arcade/wiki/Type-of-agents)**
 2. **[Structures](https://github.com/traguill/AI-Arcade/wiki/Structures)**
 3. **[Atomic behaviours](https://github.com/traguill/AI-Arcade/wiki/Atomic-behaviours)**
 4. **[Player influence on the ecosystem](https://github.com/traguill/AI-Arcade/wiki/Player-influence-over-the-ecosystem)**
