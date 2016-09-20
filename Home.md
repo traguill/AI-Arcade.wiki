@@ -1,18 +1,10 @@
 Welcome to the AI-Arcade wiki!
 
-## Type of agents
-
-- Young people that have different preferences:
-
-* Fighting Games
-* Racing Games
-* Shooting Games
-* Dancing Games
-* Sports Games
-
-- A barman
-- Repairman
-
+1. **[Type of agents](https://github.com/traguill/AI-Arcade/wiki/Type-of-agent)**
+2. **[Structures]
+3. **[Atomic behaviours]
+4. **[Player influence on the ecosystem]
+5. **[Cost/money sources]
 
 ## Structures
 
