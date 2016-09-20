@@ -1,6 +1,6 @@
 ###[HOME](https://github.com/traguill/AI-Arcade/wiki)
 ***
-###[Type of agents](https://github.com/traguill/AI-Arcade/wiki/Type-of-agent)
+###[Type of agents](https://github.com/traguill/AI-Arcade/wiki/Type-of-agents)
 ***
 ###[Structures](https://github.com/traguill/AI-Arcade/wiki/Structures)
 ***
