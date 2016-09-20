@@ -1,4 +1,4 @@
-####[HOME](https://github.com/traguill/AI-Arcade/wiki)
+###[HOME](https://github.com/traguill/AI-Arcade/wiki)
 ***
 ###[Type of agents](https://github.com/traguill/AI-Arcade/wiki/Type-of-agent)
 ***
