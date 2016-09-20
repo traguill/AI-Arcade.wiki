@@ -2,8 +2,6 @@
 
 The player can build:
 
-The player can build:
-
 * Arcade machines:
    * Fight arcade machine
    * Car driving arcade machine
