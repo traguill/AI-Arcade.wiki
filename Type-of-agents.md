@@ -2,13 +2,13 @@
 
 Young people that have different preferences:
 
-Fighting Games
+* Fighting Games
+* Racing Games
+* Shooting Games
+* Dancing Games
+* Sports Games
 
-Racing Games
-Shooting Games
-Dancing Games
-Sports Games
+Apart from young people the game has another two different agents:
 
-A barman
-
-Repairman
+* A barman
+* Repairman
