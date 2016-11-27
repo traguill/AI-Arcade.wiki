@@ -5,3 +5,5 @@ Welcome to the AI-Arcade wiki!
 3. **[Atomic behaviours](https://github.com/traguill/AI-Arcade/wiki/Atomic-behaviours)**
 4. **[Player influence on the ecosystem](https://github.com/traguill/AI-Arcade/wiki/Player-influence-over-the-ecosystem)**
 5. **[Cost/money sources](https://github.com/traguill/AI-Arcade/wiki/Costs---Money-sources)**
+6. **[Behaviour Tree](https://github.com/traguill/AI-Arcade/wiki/Behavior-Trees)**
+
