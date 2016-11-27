@@ -3,7 +3,6 @@
 An agent have:
 
 * X time that spends in the arcade, this can be modified by:
-   * Food or drink bought in the bar: increases the time.
    * Wining games: increases the time.
 * Skill: the probability to win a game and play another.
 * Type preference: the agent tends to go to the machine they prefer. The preference types are:
