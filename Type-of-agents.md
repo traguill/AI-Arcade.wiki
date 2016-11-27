@@ -10,5 +10,6 @@ Young people that have different preferences:
 
 Apart from young people the game has another two different agents:
 
-* A barman
+* A security guard
 * Repairman
+* Shop assistant
