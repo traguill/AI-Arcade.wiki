@@ -9,6 +9,7 @@ An agent have:
    * Popular A.Machine
    * Medium A.Machine
    * Simple A.Machine
+
 * Satisfaction when leaving: depends on:
    * Time spend in the arcade.
    * Time spend playing.
