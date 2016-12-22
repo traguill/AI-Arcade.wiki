@@ -10,7 +10,7 @@ An agent have:
    * Medium A.Machine
    * Simple A.Machine
 
-* Satisfaction when leaving: depends on:
+* Satisfaction when leaving depends on:
    * Time spend in the arcade.
    * Time spend playing.
    * Time wasted waiting in a queue.
