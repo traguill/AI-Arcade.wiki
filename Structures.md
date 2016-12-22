@@ -1,12 +1,12 @@
 ## Structures
 
-The player can build:
+The player can buy:
 
 * Arcade machines:
-   * Fight arcade machine
-   * Car driving arcade machine
-   * Motorbike arcade machine
-   * Time crisis
-   * DDR (dance machine)
-   * Sports arcade machine
-   * Claw arcade machine
+   * Simple Arcade Machine
+   * Medium Arcade Machine
+   * Popular Arcade Machine
+
+* Security Guard
+* Repairman
+
