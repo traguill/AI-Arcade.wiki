@@ -1,7 +1,8 @@
 ## Player influence over the ecosystem
 
 The player can:
-* Buy new machines
+* Buy new machines(Simple, Popular or Medium Machines)
 * Repair machines: it can be completely broken(repair) or partially broken(revision)
-* Create tournaments of a specific arcade machine
+* Employ Security Guards
 * Employ Technician
+* Catch a Punk
