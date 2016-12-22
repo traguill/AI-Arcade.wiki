@@ -13,3 +13,6 @@ The player loses money with:
 * Variable "Rent" that will increase every day.
 * Machine reparations (repair is more expensive than revision).
 * Buy new structures (machines) or employees.
+
+Moreover, the player starts with X amount of popularity.
+The popularity will increase the number of clients that will enter into our shop. This will increase or decrease regarding with the satisfaction of the consumers.
