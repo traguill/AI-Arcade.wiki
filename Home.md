@@ -1,3 +1,5 @@
+![](https://i.imgur.com/BLvWvUy.png)
+
 Welcome to the AI-Arcade wiki!
 
 1. **[Type of agents](https://github.com/traguill/AI-Arcade/wiki/Type-of-agents)**
