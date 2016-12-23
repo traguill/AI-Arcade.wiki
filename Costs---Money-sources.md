@@ -18,6 +18,7 @@ The player loses money with:
 
 * Machine reparations.
 * Buy new structures (machines) or employees.
+* Salary of employees
 
 Moreover, the player starts with 50% amount of popularity.
 The popularity will increase the number of clients that will enter into our shop. This will increase or decrease regarding with the satisfaction of the consumers.
