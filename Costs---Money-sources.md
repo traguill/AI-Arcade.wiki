@@ -1,6 +1,6 @@
 ## Costs / Money sources
 
-The player starts with X amount of money and one machine (to choose). 
+The player starts with 250$ without machines in the Arcade. 
 
 The player wins money with:
 
