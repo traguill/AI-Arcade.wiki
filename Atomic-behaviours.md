@@ -14,7 +14,7 @@ An agent have:
    * Time spend in the arcade.
    * Time spend playing.
    * Time wasted waiting in a queue.
-   * Winned / Losed games.
+   * Won/Lost games.
 
 The machines have:
 
